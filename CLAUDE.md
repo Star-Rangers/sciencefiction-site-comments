@@ -39,7 +39,17 @@ Discussions tab, not in git.
   follows that ruling's account of giscus. If the note changes there, the
   README follows. House rules or a code of conduct would be a policy
   document, which the same ruling leaves to Dermot to write; don't add one
-  here.
+  here. The section's paragraph on starting a thread by hand (added
+  2026-12-07, the equivalent of churchspace-site-comments PR #7) restates
+  the category split in the first bullet above and the format tables in
+  star-rangers' `TECHNICAL-README.md`, and rules nothing either. Unlike the
+  sister board's, it cites no invitation, because this board's welcome post
+  (#1, in Fan Creations) does not invite new threads. If a category's
+  format or description changes in the Discussions tab, that paragraph
+  follows.
+  It leaves Announcements unnamed because that table records it in
+  Announcement format, which keeps new threads to maintainers, and the
+  format can't be read from the API to confirm it.
 - **`scripts/fetch-giscus-ids.js` is an older copy of the star-rangers script
   of the same name and cannot run here**: it looks for `../src/_data/giscus.js`,
   which this repository does not have. The authoritative copy is
