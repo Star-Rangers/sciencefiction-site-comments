@@ -8,4 +8,6 @@ Comments on the sites are powered by [giscus](https://giscus.app), which maps ea
 
 The usual way in is from the story itself. Each character, lore, glossary, codex, chapter, scene and journal page on the editions above ends in a *Discussion* heading, and *Show discussion* under it opens that page's thread with a box to write in. Reading needs nothing; posting needs a GitHub account, because every comment is kept in a GitHub Discussion. A page's thread is created the first time someone comments on it, so a page with no thread here is one nobody has commented on yet.
 
+A thread that belongs to no one page can also be started here directly. The categories in the Discussions tab that are open for that are *General*, *Q&A*, *Theories & Predictions* and *Fan Creations*; each carries a line saying what it is for. *Characters*, *Lore & Worldbuilding*, *Episodes Discussion* and *Journal* hold the threads the editions open for their own pages, so GitHub offers no way to start one there by hand; a comment on a page goes in from the page itself.
+
 Comments are public as soon as they are posted. As the note on each page says, they are read after they are posted and anything unsuitable is removed.
